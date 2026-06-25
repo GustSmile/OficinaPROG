@@ -1,35 +1,39 @@
+package com.FolhaPagamento.FolhaPagamento.domain.entities;
+
 public class Cargo {
     private String nomeCargo;
     private int cargaHoraria;
-    private double salario;
+    private double salarioBase;
 
-    public Cargo(int cargaHoraria, String nomeCargo, double salario) {
-        this.cargaHoraria = cargaHoraria;
+    public Cargo() {}
+
+    public Cargo(String nomeCargo, int cargaHoraria, double salarioBase) {
         this.nomeCargo = nomeCargo;
-        this.salario = salario;
+        this.cargaHoraria = cargaHoraria;
+        this.salarioBase = salarioBase;
     }
 
-    // NOME DO CARGO
     public String getNomeCargo() {
         return nomeCargo;
     }
+
     public void setNomeCargo(String nomeCargo) {
         this.nomeCargo = nomeCargo;
     }
 
-    // CARGA HORARIA
     public int getCargaHoraria() {
         return cargaHoraria;
     }
+
     public void setCargaHoraria(int cargaHoraria) {
         this.cargaHoraria = cargaHoraria;
     }
 
-    // SALARIO
-    public double getSalario() {
-        return salario;
+    public double getSalarioBase() {
+        return salarioBase;
     }
-    public void setSalario(double salario) {
-        this.salario = salario;
+
+    public void setSalarioBase(double salarioBase) {
+        this.salarioBase = salarioBase;
     }
 }
